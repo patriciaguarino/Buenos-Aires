@@ -1,0 +1,16 @@
+{
+  "name": "filosofia-adolescentes",
+  "version": "1.0.0",
+  "description": "Adapta textos de filosofia al lenguaje de adolescentes usando la API de Claude",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
